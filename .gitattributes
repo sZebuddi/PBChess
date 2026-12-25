@@ -1,0 +1,5 @@
+* text=auto
+*.pb text eol=crlf
+*.pbi text eol=crlf
+*.cmd text eol=crlf
+*.nnue binary
